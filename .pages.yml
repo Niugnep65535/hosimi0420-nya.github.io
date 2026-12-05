@@ -51,6 +51,10 @@ content:
         label: "標題"
         type: string
         required: true
+      - name: comments
+        type: boolean
+        default: false
+        hidden: true
       - name: body
         label: "內容"
         type: rich-text
@@ -66,6 +70,10 @@ content:
         label: "標題"
         type: string
         required: true
+      - name: comments
+        type: boolean
+        default: false
+        hidden: true
       - name: body
         label: "內容"
         type: rich-text
@@ -81,6 +89,10 @@ content:
         label: "標題"
         type: string
         required: true
+      - name: comments
+        type: boolean
+        default: false
+        hidden: true
       - name: date
         label: "日期"
         type: date

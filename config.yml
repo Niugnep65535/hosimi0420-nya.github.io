@@ -42,15 +42,18 @@ menu:
     - name: 標籤
       url: tags/
       weight: 3   
+    - name: 系列
+      url: series/
+      weight: 4  
     - name: 關於
       url: about
-      weight: 4
+      weight: 5
     - name: 部落捲
       url: blogroll
-      weight: 5
+      weight: 6
     - name: 近況
       url: now
-      weight: 6
+      weight: 7
     - name: 🔍︎
       url: search/
       weight: 999
