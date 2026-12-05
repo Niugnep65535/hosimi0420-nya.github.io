@@ -1,5 +1,5 @@
 baseURL: "/"  # 這裡要把 baseURL 改成 https://<GitHub帳號名稱>.github.io
-title: 夜星見 - The Never Ending Dreaming  # 這是部落格標題
+title: 夜星見的部落格  # 這是部落格標題
 copyright: "© 2026 夜星見 · All Rights Reserved"  # 這是網站底部的授權說明，我現在是寫所有權利保留，也可以改成 CC 授權
 theme: [PaperMod]  # 這是主題設定，不要動它
 defaultContentLanguage: zh-tw  # 設定顯示為中文，我等等幫忙做個中文化
