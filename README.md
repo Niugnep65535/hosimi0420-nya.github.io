@@ -6,5 +6,9 @@
 
 PaperMod 主題現為 hard-fork，無法同步上游（不過這樣也夠用了）
 
+## TODO
+- [ ] 設定 [Pages CMS](https://app.pagescms.org)
+- [ ] 設定 GitHub Pages
+
 ## 授權
 MIT License
