@@ -91,7 +91,7 @@ params:
   ShowAllPagesInArchive: false  # 是否在歷年文章顯示所有內容（包含特殊內容，比如關於）
   ShowPageNums: true  # 是否在文章列表的「上一頁」、「下一頁」顯示現在第幾頁
   ShowToc: true  # 是否顯示最上面的「目錄」列表
-  comments: false  # 是否顯示留言區
+  comments: true  # 是否顯示留言區
   images: ["images/papermod-cover.png"]
 
   # 是否使用個人檔案模式
