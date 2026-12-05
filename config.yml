@@ -25,6 +25,10 @@ taxonomies:
   tag: tags
   series: series
 
+# 跳過 JSON 壓縮以免報錯
+minify:
+  disableJSON: true
+
 # 這是選單，name 欄位代表顯示什麼內容；url 代表連線到哪裡；weight 代表優先順序，越小的靠越左邊
 # 搜尋建議放在最右邊
 menu:
@@ -75,7 +79,7 @@ outputs:
 params:
   env: production  # 這樣可以一次啟用一堆功能，不要動它
   description: "The Never Ending Dreaming!"  # 我也不知道這個註解有啥用，放著唄
-  author: 夜星見
+  author: "夜星見"
   # author: ["夜星見", "豆子", "那個誰"]  # 如果有一堆作者，可以用這個替換掉上面那個
 
   defaultTheme: auto  # 預設按照裝置切換黑白
